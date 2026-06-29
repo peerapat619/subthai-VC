@@ -126,3 +126,16 @@ https://github.com/peerapat619a
 ## License
 
 This project is provided for educational and community purposes.
+
+## Disclaimer
+
+This project is an unofficial fan-made Thai translation mod for Grand Theft Auto: Vice City.
+
+This project is not affiliated with, endorsed by, sponsored by, or approved by Rockstar Games or Take-Two Interactive.
+
+Grand Theft Auto, Vice City, Rockstar Games, and all related trademarks, logos, characters, audio, and game assets are the property of their respective owners.
+
+This repository contains only fan-created modifications and translation work. Ownership of the original game and its assets remains with Rockstar Games and Take-Two Interactive.
+
+Users must own a legitimate copy of Grand Theft Auto: Vice City to use this mod.
+
