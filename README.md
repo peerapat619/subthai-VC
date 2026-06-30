@@ -9,9 +9,6 @@ GTA Vice City Thai Subtitle Mod (subthai)
 2. คัดลอกไฟล์และโฟลเดอร์ทั้งหมดที่อยู่ข้างใน subthai
 3. นำไปวางทับในโฟลเดอร์เกม Grand Theft Auto Vice City
 4. เปิด gta-vc.exe แล้วทดสอบซับไทย
-<img width="1486" height="747" alt="image" src="https://github.com/user-attachments/assets/7e64d19b-42bc-4c13-9bbd-2919bd418e00" />
-
-https://www.nexusmods.com/grandtheftautovicecity/mods/719
 สำคัญ:
 - ให้คัดลอกของข้างใน subthai ไปวางที่รากโฟลเดอร์เกม ไม่ใช่วางโฟลเดอร์ subthai ซ้อนเข้าไปเฉย ๆ
 - แนะนำให้สำรองไฟล์ TEXT\american.gxt เดิมก่อนวางทับ ถ้าต้องการย้อนกลับ
