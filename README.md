@@ -139,3 +139,27 @@ This repository contains only fan-created modifications and translation work. Ow
 
 Users must own a legitimate copy of Grand Theft Auto: Vice City to use this mod.
 
+## 🙏 Credits
+
+Special thanks to the creators and contributors whose work helped inspire and support the development of this project.
+
+### Thai Translation Mod Inspiration
+
+This project was inspired in part by the Thai translation modding community and previous Thai localization projects for Grand Theft Auto.
+
+Special thanks to the author of the Thai Translation Mod for Grand Theft Auto: The Trilogy – The Definitive Edition on Nexus Mods:
+
+🔗 https://www.nexusmods.com/grandtheftautothetrilogy/mods/449
+
+Their work helped demonstrate the possibility of bringing Thai language support to Grand Theft Auto titles and inspired further community-driven localization efforts.
+
+### Font & Open Source Components
+
+* Sarabun Font Project
+* ASI Loader Community Tools
+* Open-source libraries used for Thai text rendering
+
+### Community
+
+Thanks to all players, testers, translators, and members of the GTA modding community who provided feedback and helped improve the mod. Grand Theft Auto modding has a long history of community-created content and collaboration.
+
