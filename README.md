@@ -3,7 +3,7 @@
 
 GTA Vice City Thai Subtitle Mod (subthai)
 
-วิธีติดตั้งแบบไม่ต้องใช้ PowerShell
+วิธีติดตั้ง:
 1. เปิดโฟลเดอร์ subthai
 2. คัดลอกไฟล์และโฟลเดอร์ทั้งหมดที่อยู่ข้างใน subthai
 3. นำไปวางทับในโฟลเดอร์เกม Grand Theft Auto Vice City
